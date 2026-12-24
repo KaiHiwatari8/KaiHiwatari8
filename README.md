@@ -30,7 +30,7 @@ I went full-time in 2023 and have been picking up speed since.
 
 **[Amberline](https://github.com/JayPrIO/amberline-app)** is a native macOS market terminal: live markets, Bitcoin order flow, stock research, backtests and AI reports that run on your own Mac. It has no accounts and cannot place real orders, and it publishes the track record of its own signals, including the bad ones.
 
-I set the direction and the rules. Claude wrote most of the code and is credited as co-author. [Read the docs](https://jayprio.github.io/amberline-docs/).
+I set the direction and the rules. Claude wrote most of the code and is credited as co-author. [Read the docs](https://amberline.docs.jaypr.io/).
 
 ## The stack
 
